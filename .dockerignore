@@ -1,0 +1,14 @@
+node_modules
+dist
+.git
+.gitignore
+README.md
+USAGE.md
+TECHNICAL_DESIGN.md
+TASKS.md
+*.md
+.DS_Store
+.env
+.env.local
+*.log
+
